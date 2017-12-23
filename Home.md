@@ -43,9 +43,19 @@ Fedora Rawhide
 Available here:
 [openSUSE download server : Fedora_Rawhide](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_Rawhide/)
 
-OpenSUSE
---------
-available soon
+OpenSUSE LEAP 42.2
+------------------
+[openSUSE download server : openSUSE_Leap_42.2](https://download.opensuse.org/repositories/home:/siro:/suse/openSUSE_Leap_42.2/)
+
+OpenSUSE LEAP 42.3
+------------------
+[openSUSE download server : openSUSE_Leap_42.3](https://download.opensuse.org/repositories/home:/siro:/suse/openSUSE_Leap_42.3/)
+
+
+Ubuntu
+-------
+comming soon
+
 
 How to use
 ==========
