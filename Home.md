@@ -38,6 +38,11 @@ Fedora 26
 Available here:
 [openSUSE download server : Fedora_26](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_26/)
 
+Fedora 27
+---------
+Available here:
+[openSUSE download server : Fedora_27](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_27/)
+
 Fedora Rawhide
 ---------
 Available here:
