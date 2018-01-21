@@ -34,39 +34,38 @@ The package is created from iXit's stable branch.
 Make sure to install packages .i686 and .x64_86 on x64_86 OS !
 The packages are linked against wine stable API and doesn't need to be rebuild on wine minor version updates.
 
-Fedora 25
+Wine-3.x
 ---------
+
+### Fedora 25
 Available here:
 [openSUSE download server : Fedora_25](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_25/)
 
-Fedora 26
----------
+### Fedora 26
 Available here:
 [openSUSE download server : Fedora_26](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_26/)
 
-Fedora 27
----------
+### Fedora 27
 Available here:
 [openSUSE download server : Fedora_27](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_27/)
 
-Fedora Rawhide
----------
+### Fedora Rawhide
 Available here:
 [openSUSE download server : Fedora_Rawhide](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_Rawhide/)
 
-OpenSUSE LEAP 42.2
-------------------
+### OpenSUSE LEAP 42.2
 [openSUSE download server : openSUSE_Leap_42.2](https://download.opensuse.org/repositories/home:/siro:/suse/openSUSE_Leap_42.2/)
 
-OpenSUSE LEAP 42.3
-------------------
+### OpenSUSE LEAP 42.3
 [openSUSE download server : openSUSE_Leap_42.3](https://download.opensuse.org/repositories/home:/siro:/suse/openSUSE_Leap_42.3/)
 
-
-Ubuntu
--------
+### Ubuntu
 comming soon
 
+
+Wine-2.x
+---------
+TODO
 
 How to use
 ==========
