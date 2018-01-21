@@ -34,8 +34,8 @@ The package is created from iXit's stable branch.
 Make sure to install packages .i686 and .x64_86 on x64_86 OS !
 The packages are linked against wine stable API and doesn't need to be rebuild on wine minor version updates.
 
-Wine-3.x
----------
+Wine-3.x / Wine-2.x
+--------------------
 
 ### Fedora 25
 Available here:
@@ -62,10 +62,6 @@ Available here:
 ### Ubuntu
 comming soon
 
-
-Wine-2.x
----------
-TODO
 
 How to use
 ==========
