@@ -13,6 +13,12 @@ wine-stable-2.0
 Stable branch for package maintainers. Based on Wine-2.0.
 Never rebased.
 
+wine-stable-3.0
+---------------
+
+Stable branch for package maintainers. Based on Wine-3.0.
+Never rebased.
+
 Other
 -----
 All other branches are outdated and shouldn't be used at all.
