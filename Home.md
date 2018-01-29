@@ -7,6 +7,12 @@ master
 Wine-nine developing branch. Might contain experimental patches.
 Rebased every few month.
 
+wine-stable-1.8
+---------------
+
+Stable branch for package maintainers. Based on Wine-1.8.
+Never rebased.
+
 wine-stable-2.0
 ---------------
 
