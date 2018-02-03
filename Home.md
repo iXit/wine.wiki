@@ -69,6 +69,18 @@ Available here:
 comming soon
 
 
+Adding a repo
+=============
+Instead of downloading packages, you can add the repo and receive automatic updates using you package manager.
+
+*Example for Fedora 27*
+
+>  dnf config-manager --add-repo https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_27/home:siro:fedora.repo
+
+>  dnf update
+
+>  dnf install wine-nine
+
 How to use
 ==========
 
