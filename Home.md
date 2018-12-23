@@ -55,6 +55,10 @@ Available here:
 Available here:
 [openSUSE download server : Fedora_27](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_27/)
 
+### Fedora 28
+Available here 
+[openSUSE download server : Fedora_28](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_28/)
+
 ### Fedora Rawhide
 Available here:
 [openSUSE download server : Fedora_Rawhide](https://download.opensuse.org/repositories/home:/siro:/fedora/Fedora_Rawhide/)
