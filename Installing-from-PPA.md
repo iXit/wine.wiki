@@ -1,9 +1,8 @@
 Installing Wine from an Ubuntu PPA
 =======================
-
-Supported Ubuntu Versions:
-
-18.04 (Bionic), 18.10 (Cosmic)
+Requirements:
+18.04 (Bionic) or 18.10 (Cosmic)
+A Gallium-based graphics driver(this means using Mesa, with nouveau, r600, or radeonsi). The AMD and NVIDIA closed source drivers are not supported.
 
 ### Tutorial
 
