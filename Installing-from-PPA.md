@@ -65,7 +65,8 @@ c. Run "wine myappname.exe"
 
 d. Search for the following text, which should be in green 
 
-````Native Direct3D 9 is active.
+````
+Native Direct3D 9 is active.
 For more information visit https://wiki.ixit.cz/d3d9
 ````
 
