@@ -24,7 +24,7 @@ You can either install pure Wine plus Gallium Nine, or Wine Staging plus Gallium
 First, let's add the PPA:
 In a terminal, please run:
 ````
-sudo add-apt-repository ppa:sarnex/wine-dri3
+sudo add-apt-repository ppa:commendsarnex/winedri3
 sudo apt-get update
 ````
 
