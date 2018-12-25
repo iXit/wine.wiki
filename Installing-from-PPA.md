@@ -29,6 +29,7 @@ sudo apt-get update
 ````
 
 Please pick (a) or (b) depending on the Wine style you want
+
 a. Pure Wine plus Gallium Nine
 Please run the below command in the terminal:
 ````
