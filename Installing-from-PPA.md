@@ -14,7 +14,7 @@ Open a terminal and run the below commands
 sudo add-apt-repository ppa:oibaf/graphics-drivers
 sudo apt-get update
 sudo apt-get upgrade (type "y" if it prompts you)
-sudo apt-get dist-upgrade (type "y" if it prompts you"
+sudo apt-get dist-upgrade (type "y" if it prompts you)
 ````
 The oibaf PPA is now installed!
 
