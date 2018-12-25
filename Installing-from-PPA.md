@@ -43,9 +43,13 @@ Wine with Gallium Nine is now installed!
 3) Enable Gallium Nine
 Gallium Nine is not enabled by default in Wine. Let's enable it:
 a. Open a terminal
+
 b. Run "winecfg"
+
 c. Head to the "Staging" tab in the window that comes up
+
 d. Check the "Enable Gallium Nine for better D3D9 graphic performance" checkbox
+
 e. Apply and save
 
 Gallium Nine is now enabled!
@@ -54,9 +58,13 @@ Gallium Nine is now enabled!
 If you have an application that uses Direct3D 9, you can confirm Gallium Nine is working by looking at the Wine output in the terminal.
 
 a. Open a terminal
+
 b. cd to the directory of the executable for your application
+
 c. Run "wine myappname.exe"
+
 d. Search for the following text, which should be in green 
+
 ````Native Direct3D 9 is active.
 For more information visit https://wiki.ixit.cz/d3d9
 ````
