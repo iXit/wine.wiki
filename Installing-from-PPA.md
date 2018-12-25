@@ -44,6 +44,7 @@ Wine with Gallium Nine is now installed!
 
 ## 3) Enable Gallium Nine
 Gallium Nine is not enabled by default in Wine. Let's enable it:
+
 a. Open a terminal
 
 b. Run "winecfg"
