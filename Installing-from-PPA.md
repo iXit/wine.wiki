@@ -7,7 +7,7 @@ Supported Ubuntu Versions:
 
 ### Tutorial
 
-1) Install the oibaf PPA to get an up-to-date Mesa installation
+## 1) Install the oibaf PPA to get an up-to-date Mesa installation
 Open a terminal and run the below commands
 ````
 sudo add-apt-repository ppa:oibaf/graphics-drivers
@@ -17,7 +17,7 @@ sudo apt-get dist-upgrade (type "y" if it prompts you"
 ````
 The oibaf PPA is now installed!
 
-2) Install Sarnex's Gallium Nine PPA
+## 2) Install Sarnex's Gallium Nine PPA
 You can either install pure Wine plus Gallium Nine, or Wine Staging plus Gallium Nine. Wine Staging has many patches on top of wine that may fix bugs, improve performance, or add features. It may also introduce issues. 
 
 First, let's add the PPA:
@@ -40,7 +40,7 @@ sudo apt-get install wine-d3d9-staging (type "y" if it prompts you)
 ````
 Wine with Gallium Nine is now installed!
 
-3) Enable Gallium Nine
+## 3) Enable Gallium Nine
 Gallium Nine is not enabled by default in Wine. Let's enable it:
 a. Open a terminal
 
@@ -54,7 +54,7 @@ e. Apply and save
 
 Gallium Nine is now enabled!
 
-4) Confirm it's working
+## 4) Confirm it's working
 If you have an application that uses Direct3D 9, you can confirm Gallium Nine is working by looking at the Wine output in the terminal.
 
 a. Open a terminal
