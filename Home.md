@@ -15,5 +15,10 @@ If you are looking for how to build wine addon packages, have a look at the *Cre
 
 [[Creating-wine-addon-packages]]
 
+### Ubuntu PPA instructions
+If you want to use an Ubuntu PPA, please see the *Installing-from-PPA* page:
+
+[[Installing-from-PPA]]
+
 ### Bugs
 Please report bugs on https://github.com/iXit/Mesa-3D/issues
